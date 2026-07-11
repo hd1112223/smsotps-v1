@@ -1,0 +1,83 @@
+{
+  "7056746440": {
+    "api_key": "uf4dzvNmzWQDlypPlTGl9qktlWdbIIgg7OD3G2DQnH8QbZu4aWBdc9j4TwNE",
+    "fav_services": [
+      "tg"
+    ],
+    "fav_countries": [
+      "85",
+      "117",
+      "67"
+    ],
+    "history": [
+      {
+        "number": "37379084070",
+        "service": "Telegram",
+        "otp": "60328"
+      },
+      {
+        "number": "37378733432",
+        "service": "Telegram",
+        "otp": "88747"
+      },
+      {
+        "number": "37379056883",
+        "service": "Telegram",
+        "otp": null
+      },
+      {
+        "number": "37379132017",
+        "service": "Telegram",
+        "otp": "65137"
+      },
+      {
+        "number": "37376917518",
+        "service": "Telegram",
+        "otp": null
+      },
+      {
+        "number": "37378531723",
+        "service": "Telegram",
+        "otp": "25865"
+      },
+      {
+        "number": "37379643564",
+        "service": "Telegram",
+        "otp": "99646"
+      },
+      {
+        "number": "37379795698",
+        "service": "Telegram",
+        "otp": null
+      },
+      {
+        "number": "64225277513",
+        "service": "Telegram",
+        "otp": null
+      },
+      {
+        "number": "64225117955",
+        "service": "Telegram",
+        "otp": null
+      },
+      {
+        "number": "64225997759",
+        "service": "Telegram",
+        "otp": null
+      },
+      {
+        "number": "64225640164",
+        "service": "Telegram",
+        "otp": null
+      },
+      {
+        "number": "64221958566",
+        "service": "Telegram",
+        "otp": null
+      }
+    ],
+    "checker_on": true,
+    "checker_bot": "@Telvalidbot",
+    "checker_session": "1BJWap1sBu1VxRFEZ1hmBsz-reu0qKloQxA2Hm7P5Sea6RiJ1kjfi2JphL8HHfa_n9gC70HzX3jsBKZUQ9bcQBKEe61YmYUZxVJUiu10J348b0KuxOz3RW-aZL0chcF9LLyppexPpO5DcMgucxBSwSZ0Qt_TASzos0I15gkrXNNYtwEA59h7WnVR5lxh0RB9IKGuMAprO55-lFAxw-V6-NBBUbgS2ll_hlBEVRIcj_h7moO0ydy9sP8518Nvfwk3FuqQgzaGU0pXvdPJTKm6qeOZlfkBYDETIY1T46geS01q2w-s_mW4_4F8cPLvEusNTPcD8CErqTDc3ePpBHjcL-0IRAlvNXwI="
+  }
+}
